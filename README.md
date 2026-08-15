@@ -1,3 +1,5 @@
+
+
 # CwA-T: A Channelwise AutoEncoder with Transformer for EEG Abnormality Detection
 
 This is the repository for ["CwA-T: A Channelwise Autoencoder with Transformer for EEG Abnormality Detection"](https://github.com/YossiZhao/CAE-T). You can checkout the [PDF file](https://github.com/YossiZhao/CwA-T/paper/CwA-T.pdf) of our paper in our GitHub repo.
@@ -27,9 +29,9 @@ Key highlights of our study:
 - **Competitive Results**: Achieved 85.0% accuracy, 76.2% sensitivity, and 91.2% specificity on the TUH Abnormal EEG Corpus.
 
 The framework’s workflow involves:
-1. Preprocessing raw EEG signals.
-2. Feature extraction using the channelwise autoencoder.
-3. Classification using the transformer model.
+1. Preprocess raw EEG signals.
+2. Extract features using the channelwise autoencoder.
+3. Classify signals using the transformer model.
 
 ### Workflow Overview
 
